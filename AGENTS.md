@@ -46,6 +46,7 @@
 | Fuzhou（一个帖子含三份 PDF：闽江夜色、石厝教堂前的卖柑人、乌山） | `_portfolio/2025-02-01-fuzhou.md` | `files/travel/fuzhou-minjiang-night-2025-02-01.pdf`、`files/travel/fuzhou-orange-seller-stone-church-2025-02-01.pdf`、`files/travel/fuzhou-wu-hill-2025-02-01.pdf` |
 | Lai Chi Wo | `_portfolio/2025-02-23-lai-chi-wo.md` | `files/travel/lai-chi-wo-2025-02-23.pdf` |
 | Kaiping: A Journey Out of Order | `_portfolio/2025-10-06-kaiping.md` | `files/travel/kaiping-2025-10-06.pdf`（约 65 MB，原始质量直接发布） |
+| A Journey Out of Order II: North Point | `_portfolio/2026-11-29-journey-out-of-order-ii-north-point.md` | `files/travel/north-point-lei-yue-mun-2026-11-29.pdf`（78,503,851 字节，原始质量直接发布） |
 
 Activities 现有两个讨论班帖子，PDF 位于 `files/activities/`，后续添加时不要删除：
 
