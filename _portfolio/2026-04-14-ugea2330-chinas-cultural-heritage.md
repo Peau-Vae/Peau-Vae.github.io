@@ -10,11 +10,11 @@ The TA of the course, Xiao Yiyang, also helped me a great deal: she introduced m
 
 Field trip reflections:
 
-1. Field trip of January 20, 2026 (Sha Tin): [reflection](/files/travel/ugea2330-hw1-field-trip-reflection.pdf).
-2. Field trip of February 7, 2026 (Old Tai Po Police Station): [reflection](/files/travel/ugea2330-hw2-field-trip-reflection.pdf).
-3. Field trip of February 22, 2026 (Ping Shan Heritage Trail): [reflection](/files/travel/ugea2330-hw3-field-trip-reflection.pdf).
+1. Field trip of January 20, 2026 (Sha Tin): [reflection](https://github.com/Peau-Vae/Peau-Vae.github.io/releases/download/large-files/ugea2330-hw1-field-trip-reflection.pdf).
+2. Field trip of February 7, 2026 (Old Tai Po Police Station): [reflection](https://github.com/Peau-Vae/Peau-Vae.github.io/releases/download/large-files/ugea2330-hw2-field-trip-reflection.pdf).
+3. Field trip of February 22, 2026 (Ping Shan Heritage Trail): [reflection](https://github.com/Peau-Vae/Peau-Vae.github.io/releases/download/large-files/ugea2330-hw3-field-trip-reflection.pdf).
 
 Project and final paper:
 
-- [Group project](/files/travel/ugea2330-group-project.pdf).
-- [Final paper](/files/travel/ugea2330-final-paper.pdf).
+- [Group project](https://github.com/Peau-Vae/Peau-Vae.github.io/releases/download/large-files/ugea2330-group-project.pdf).
+- [Final paper](https://github.com/Peau-Vae/Peau-Vae.github.io/releases/download/large-files/ugea2330-final-paper.pdf).
