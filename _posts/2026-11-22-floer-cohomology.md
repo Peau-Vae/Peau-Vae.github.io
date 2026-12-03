@@ -45,6 +45,8 @@ Notes on Lagrangian Floer cohomology, with a summary of each lecture. For the co
 - Properties of $\mathcal{M}$: compactness / lack of compactness; transversality $\Rightarrow \dim \mathcal{M} = \mu(\widetilde{p}^+) - \mu(\widetilde{p}^-) - 1$; $\pi_2(X, L_i) = 0$ and $\pi_2(X) = 0$ $\Rightarrow$ no bubbling; monotone Lagrangian with $N_L \geq 3$ $\Rightarrow$ no bubbling.
 - Method: assuming transversality, compare two moduli maps $f, g$ into $X$: $f(x) = g(*)$ $\Leftrightarrow$ $\dim \mathcal{M}_1 + \dim \mathcal{M}_2 \geq \dim X$; use Fredholm theory and index theory to find $\dim \mathcal{M}$.
 
+Correction: the formula $\mu_L(A) = 2c_1(TX)(A)$ for $A \in H_2(X)$ is not correct. The correct approach is to use the additivity of the index: $\mathrm{Ind}\, D_{u_\infty} = \mathrm{Ind}\, D_f + \mathrm{Ind}\, D_{u'} - 2n$. (Explanation: the index counts the degrees of freedom of infinitesimal local deformations, so indices are additive; the $-2n$ term appears because the sphere and the strip must meet, so their infinitesimal deformation directions must agree in $TX$, whose real dimension is $2n$.) The index $\mathrm{Ind}\, D_f$ can be computed by Riemann–Roch. The other results above are correct.
+
 [Read or download the PDF](/files/notes/floer-cohomology-lec-4.pdf).
 
 ## Lecture 5
