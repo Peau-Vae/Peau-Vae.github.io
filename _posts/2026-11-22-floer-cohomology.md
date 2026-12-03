@@ -1,7 +1,7 @@
 ---
 title: "Floer Cohomology"
 date: 2026-11-22
-excerpt: "Notes on Lagrangian Floer Cohomology, taught by Prof. Kaoru Ono. [Lecture 1–2](/files/notes/floer-cohomology-lec-1-2.pdf), [3](/files/notes/floer-cohomology-lec-3.pdf), [4](/files/notes/floer-cohomology-lec-4.pdf), [5](/files/notes/floer-cohomology-lec-5.pdf), [6](/files/notes/floer-cohomology-lec-6.pdf), [7](/files/notes/floer-cohomology-lec-7.pdf), [8](/files/notes/floer-cohomology-lec-8.pdf)."
+excerpt: "Notes on Lagrangian Floer Cohomology, taught by Prof. Kaoru Ono. [Lecture 1–2](https://github.com/Peau-Vae/Peau-Vae.github.io/releases/download/large-files/floer-cohomology-lec-1-2.pdf), [3](https://github.com/Peau-Vae/Peau-Vae.github.io/releases/download/large-files/floer-cohomology-lec-3.pdf), [4](https://github.com/Peau-Vae/Peau-Vae.github.io/releases/download/large-files/floer-cohomology-lec-4.pdf), [5](https://github.com/Peau-Vae/Peau-Vae.github.io/releases/download/large-files/floer-cohomology-lec-5.pdf), [6](https://github.com/Peau-Vae/Peau-Vae.github.io/releases/download/large-files/floer-cohomology-lec-6.pdf), [7](https://github.com/Peau-Vae/Peau-Vae.github.io/releases/download/large-files/floer-cohomology-lec-7.pdf), [8](https://github.com/Peau-Vae/Peau-Vae.github.io/releases/download/large-files/floer-cohomology-lec-8.pdf)."
 ---
 
 Notes on Lagrangian Floer cohomology, with a summary of each lecture. For the course, please refer to [Lectures on Lagrangian Floer Theory by Professor Kaoru Ono](https://hackmd.io/@nYzitppIRA2rAo3R9To9FA/ryaYvna5M?type=view).
@@ -24,7 +24,7 @@ Notes on Lagrangian Floer cohomology, with a summary of each lecture. For the co
 - Formal definition of $CN^k(\alpha)$ as a freely generated module over $\Lambda_\alpha$, and $\delta \colon CN^k(\alpha) \to CN^{k+1}(\alpha)$ defined by $\delta(q^-) = \sum \sharp \mathcal{M}(q^-, q^+) q^+$; check that $\delta^2 = 0$.
 - Construction of Floer cohomology: find $\widetilde{\mathcal P}$ and $\mathcal{A}_{L_0,L_1}$; define the Novikov ring $\Lambda$ and its grading via the Maslov index; introduce another covering space $\widetilde{\mathcal P}$ to make the grading well-defined.
 
-[Read or download the PDF](/files/notes/floer-cohomology-lec-1-2.pdf).
+[Read or download the PDF](https://github.com/Peau-Vae/Peau-Vae.github.io/releases/download/large-files/floer-cohomology-lec-1-2.pdf).
 
 ## Lecture 3
 
@@ -35,7 +35,7 @@ Notes on Lagrangian Floer cohomology, with a summary of each lecture. For the co
 - The Sacks–Uhlenbeck argument: for $\\{f_j\\}$ with uniformly bounded energy, after taking a subsequence, $f_j \to f_\infty$ on $\Sigma \setminus \\{\text{finitely many points}\\}$ with $f_\infty$ holomorphic; the method deletes the "bad disks" (those with too high energy) and then applies Ascoli–Arzelà.
 - Removal of singularity: $f \colon D^* \to X$ extends to $D$ if $E(f) < \infty$; study how $f$ acts on $(-\infty, -R] \times S^1$, let $\gamma_r$ = image of $f$ restricted to $\{r\} \times S^1$ converge to $p \in X$, then estimate the norm of $df$ to get $f \in W^{1,p}$, $p > 2$, and apply Theorem I.
 
-[Read or download the PDF](/files/notes/floer-cohomology-lec-3.pdf).
+[Read or download the PDF](https://github.com/Peau-Vae/Peau-Vae.github.io/releases/download/large-files/floer-cohomology-lec-3.pdf).
 
 ## Lecture 4
 
@@ -47,7 +47,7 @@ Notes on Lagrangian Floer cohomology, with a summary of each lecture. For the co
 
 Correction: the formula $\mu_L(A) = 2c_1(TX)(A)$ for $A \in H_2(X)$ is not correct. The correct approach is to use the additivity of the index: $\mathrm{Ind}\, D_{u_\infty} = \mathrm{Ind}\, D_f + \mathrm{Ind}\, D_{u'} - 2n$. (Explanation: the index counts the degrees of freedom of infinitesimal local deformations, so indices are additive; the $-2n$ term appears because the sphere and the strip must meet, so their infinitesimal deformation directions must agree in $TX$, whose real dimension is $2n$.) The index $\mathrm{Ind}\, D_f$ can be computed by Riemann–Roch. The other results above are correct.
 
-[Read or download the PDF](/files/notes/floer-cohomology-lec-4.pdf).
+[Read or download the PDF](https://github.com/Peau-Vae/Peau-Vae.github.io/releases/download/large-files/floer-cohomology-lec-4.pdf).
 
 ## Lecture 5
 
@@ -56,7 +56,7 @@ Correction: the formula $\mu_L(A) = 2c_1(TX)(A)$ for $A \in H_2(X)$ is not corre
 - Proof: continuation map (two constructions); chain homotopy of two paths of isotopy.
 - Two examples of when and why $\delta^2 \neq 0$ ($T^2$ and $S^2$).
 
-[Read or download the PDF](/files/notes/floer-cohomology-lec-5.pdf).
+[Read or download the PDF](https://github.com/Peau-Vae/Peau-Vae.github.io/releases/download/large-files/floer-cohomology-lec-5.pdf).
 
 ## Lecture 6
 
@@ -67,12 +67,12 @@ Correction: the formula $\mu_L(A) = 2c_1(TX)(A)$ for $A \in H_2(X)$ is not corre
 - Topological index = analytic index, which explains why $\mathrm{Ind} D\bar{\partial}_u = \mu(\widetilde{p}^+) - \mu(\widetilde{p}^-)$.
 - Orientation issue: for $(E, F) \to (D, \partial D)$, a trivialization of $F$ gives an orientation of $\mathrm{Ind} \bar{\partial}_{(E,F)}$. For $w:S^1\times (D,\partial D)\to (X,L)$, assuming $L$ spin, we can get an oriented index bundle $\\{\mathrm{Ind} D \bar\partial _{w _\theta}\\}\to S^1$, and hence (?) an orientation of $\mathcal{M}(\widetilde{p}^-, \widetilde{p}^+)$.
 
-[Read or download the PDF](/files/notes/floer-cohomology-lec-6.pdf).
+[Read or download the PDF](https://github.com/Peau-Vae/Peau-Vae.github.io/releases/download/large-files/floer-cohomology-lec-6.pdf).
 
 ## Lecture 7
 
-[Read or download the PDF](/files/notes/floer-cohomology-lec-7.pdf).
+[Read or download the PDF](https://github.com/Peau-Vae/Peau-Vae.github.io/releases/download/large-files/floer-cohomology-lec-7.pdf).
 
 ## Lecture 8
 
-[Read or download the PDF](/files/notes/floer-cohomology-lec-8.pdf).
+[Read or download the PDF](https://github.com/Peau-Vae/Peau-Vae.github.io/releases/download/large-files/floer-cohomology-lec-8.pdf).
