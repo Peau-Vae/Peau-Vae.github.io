@@ -35,18 +35,18 @@
 - 头像：`images/profile.jpg`，应保持彩色。不要重新加入 `filter: grayscale(...)`。
 - 名字下方的旧 bio 已按用户要求删除，不要自行补回。
 - Publications、Activities、CV 当前只有页面标题，没有正文或条目。这是用户要求的“清空”，不是构建失败。
-- Travel 现有四篇游记（原始 PDF 直接发布，未经降质，位于 `files/travel/`），后续添加内容时不要删除：
+- Travel 现有九篇帖子（原始 PDF 未经降质，现均存于 GitHub Release `large-files`，即 `https://github.com/Peau-Vae/Peau-Vae.github.io/releases/tag/large-files`；本地 `files/travel/` 已清空），后续添加内容时不要删除：
 
 | 标题 | Markdown 条目 | PDF |
 |---|---|---|
-| Yuen Long: Shap Pat Heung and Pat Heung | `_portfolio/2024-12-20-yuen-long-shap-pat-heung.md` | `files/travel/yuen-long-shap-pat-heung-pat-heung-2024-12-20.pdf` |
-| Yuen Long: Tai Tong and Tung Shing Lei | `_portfolio/2024-12-23-yuen-long-tai-tong.md` | `files/travel/yuen-long-tai-tong-tung-shing-lei-2024-12-23.pdf` |
-| Tai Po: Tai Mei Tuk | `_portfolio/2024-12-25-tai-po-tai-mei-tuk.md` | `files/travel/tai-po-tai-mei-tuk-2024-12-25.pdf` |
-| Tai Po: Lam Tsuen | `_portfolio/2025-01-25-tai-po-lam-tsuen.md` | `files/travel/tai-po-lam-tsuen-2025-01-25.pdf` |
-| Fuzhou（一个帖子含三份 PDF：闽江夜色、石厝教堂前的卖柑人、乌山） | `_portfolio/2025-02-01-fuzhou.md` | `files/travel/fuzhou-minjiang-night-2025-02-01.pdf`、`files/travel/fuzhou-orange-seller-stone-church-2025-02-01.pdf`、`files/travel/fuzhou-wu-hill-2025-02-01.pdf` |
-| Lai Chi Wo | `_portfolio/2025-02-23-lai-chi-wo.md` | `files/travel/lai-chi-wo-2025-02-23.pdf` |
-| Kaiping: A Journey Out of Order | `_portfolio/2025-10-06-kaiping.md` | `files/travel/kaiping-2025-10-06.pdf`（约 65 MB，原始质量直接发布） |
-| A Journey Out of Order II: North Point | `_portfolio/2026-11-29-journey-out-of-order-ii-north-point.md` | `files/travel/north-point-lei-yue-mun-2026-11-29.pdf`（78,503,851 字节，原始质量直接发布） |
+| Yuen Long: Shap Pat Heung and Pat Heung | `_portfolio/2024-12-20-yuen-long-shap-pat-heung.md` | Release：`yuen-long-shap-pat-heung-pat-heung-2024-12-20.pdf` |
+| Yuen Long: Tai Tong and Tung Shing Lei | `_portfolio/2024-12-23-yuen-long-tai-tong.md` | Release：`yuen-long-tai-tong-tung-shing-lei-2024-12-23.pdf` |
+| Tai Po: Tai Mei Tuk | `_portfolio/2024-12-25-tai-po-tai-mei-tuk.md` | Release：`tai-po-tai-mei-tuk-2024-12-25.pdf` |
+| Tai Po: Lam Tsuen | `_portfolio/2025-01-25-tai-po-lam-tsuen.md` | Release：`tai-po-lam-tsuen-2025-01-25.pdf` |
+| Fuzhou（一个帖子含三份 PDF：闽江夜色、石厝教堂前的卖柑人、乌山） | `_portfolio/2025-02-01-fuzhou.md` | Release：`fuzhou-minjiang-night-2025-02-01.pdf`、Release：`fuzhou-orange-seller-stone-church-2025-02-01.pdf`、Release：`fuzhou-wu-hill-2025-02-01.pdf` |
+| Lai Chi Wo | `_portfolio/2025-02-23-lai-chi-wo.md` | Release：`lai-chi-wo-2025-02-23.pdf` |
+| Kaiping: A Journey Out of Order | `_portfolio/2025-10-06-kaiping.md` | Release：`kaiping-2025-10-06.pdf` |
+| A Journey Out of Order II: North Point | `_portfolio/2026-11-29-journey-out-of-order-ii-north-point.md` | Release：`north-point-lei-yue-mun-2026-11-29.pdf` |
 
 Activities 现有两个讨论班帖子，PDF 位于 `files/activities/`，后续添加时不要删除：
 
@@ -55,7 +55,7 @@ Activities 现有两个讨论班帖子，PDF 位于 `files/activities/`，后续
 | Heat Kernel and Dirac Operator Seminar | `_talks/2026-05-18-heat-kernel-dirac-operator-seminar.md` | `files/activities/heat-kernel-local-index-seminar-poster.pdf`、`heat-kernel-seminar-iii-clifford-module-dirac-operator.pdf`、`heat-kernel-seminar-vi-equivariant-local-index.pdf` |
 | Spectral Sequence Seminar | `_talks/2026-08-01-spectral-sequence-seminar.md` | `files/activities/spectral-sequence-seminar-iii-morse-homology.pdf` |
 
-| UGEA2330 China's Cultural Heritage: Course Essays（一个帖子含五份 PDF：三次 field trip 反思、group project、期末论文） | `_portfolio/2026-04-14-ugea2330-chinas-cultural-heritage.md` | `files/travel/ugea2330-hw1-field-trip-reflection.pdf`、`ugea2330-hw2-field-trip-reflection.pdf`、`ugea2330-hw3-field-trip-reflection.pdf`、`ugea2330-group-project.pdf`、`ugea2330-final-paper.pdf` |
+| UGEA2330 China's Cultural Heritage: Course Essays（一个帖子含五份 PDF：三次 field trip 反思、group project、期末论文） | `_portfolio/2026-04-14-ugea2330-chinas-cultural-heritage.md` | Release：`ugea2330-hw1-field-trip-reflection.pdf`、`ugea2330-hw2-field-trip-reflection.pdf`、`ugea2330-hw3-field-trip-reflection.pdf`、`ugea2330-group-project.pdf`、`ugea2330-final-paper.pdf` |
 
 Teaching 页面当前内容：2026 Autumn, TA of MMAT5350 Coding Theory.（用户曾直接在 GitHub 将 Spring 改为 Autumn，以远端为准。）
 - 首页 Explore 链接仍然保留，指向上述页面和 Notes。
@@ -71,12 +71,12 @@ Teaching 页面当前内容：2026 Autumn, TA of MMAT5350 Coding Theory.（用�
 | Teaching | `_pages/teaching.md` | 直接编辑该页面（普通文字页面，不用帖文模式） |
 | CV | `_pages/cv.md` | 直接编辑该页面 |
 
-当前 Notes 有八份内容（两份含多份 PDF 的帖文：Floer 7 份、Deformation 3 份）。后续添加内容时不要删除它们：
+当前 Notes 有八份内容（两份含多份 PDF 的帖文：Floer 7 份、Deformation 3 份；这两组 PDF 与全部游记 PDF 均已移至 GitHub Release `large-files`，页面链接指向 Release 下载地址）。后续添加内容时不要删除它们：
 
 | 标题 | Markdown 条目 | PDF |
 |---|---|---|
-| Deformation Theory of Complex Manifolds（MATH6031 Topics in Algebra, Autumn 2026, Dr. Zhang Runze，lecture notes 1–9 分三份 PDF） | `_posts/2026-12-01-deformation-theory-of-complex-manifolds.md` | `files/notes/deformation-theory-complex-manifolds-1-3.pdf`、`deformation-theory-complex-manifolds-4-6.pdf`、`deformation-theory-complex-manifolds-7-9.pdf`（共 3 份，49,916,663 字节） |
-| Floer Cohomology（lecture notes 1–8，其中 Lecture 1–2 合一份 PDF，帖文含 Lecture 1–6 的手写要点转录） | `_posts/2026-11-22-floer-cohomology.md` | `files/notes/floer-cohomology-lec-1-2.pdf` … `floer-cohomology-lec-8.pdf`（共 7 份，185,947,079 字节） |
+| Deformation Theory of Complex Manifolds（MATH6031 Topics in Algebra, Autumn 2026, Dr. Zhang Runze，lecture notes 1–9 分三份 PDF） | `_posts/2026-12-01-deformation-theory-of-complex-manifolds.md` | Release：`deformation-theory-complex-manifolds-1-3.pdf`、`deformation-theory-complex-manifolds-4-6.pdf`、`deformation-theory-complex-manifolds-7-9.pdf`（共 3 份） |
+| Floer Cohomology（lecture notes 1–8，其中 Lecture 1–2 合一份 PDF，帖文含 Lecture 1–6 的手写要点转录） | `_posts/2026-11-22-floer-cohomology.md` | Release：`floer-cohomology-lec-1-2.pdf` … `floer-cohomology-lec-8.pdf`（共 7 份） |
 | Geometric Quantization | `_posts/2026-06-17-geometric-quantization.md` | `files/notes/geometric-quantization.pdf` |
 | MATH4080 Modules and Group Representation | `_posts/2026-05-03-math4080-modules-and-group-representation.md` | `files/notes/math4080-modules-and-group-representation.pdf` |
 | MATH5051 Abstract Algebra I: Commutative Algebra Notes | `_posts/2026-02-11-math5051-commutative-algebra-notes.md` | `files/notes/math5051-commutative-algebra-notes.pdf` |
@@ -224,7 +224,7 @@ gh release upload "large-files" \
   --repo Peau-Vae/Peau-Vae.github.io
 ```
 
-如果 `large-files` Release 已存在，只执行 `gh release upload`，不要重复创建。网页中的链接形如：
+如果 `large-files` Release 已存在，只执行 `gh release upload`，不要重复创建。（2026-12 已实际采用：25 份 PDF 存于该 Release，仓库内已删除，页面链接已指向 Release。）网页中的链接形如：
 
 ```markdown
 [Read or download the original PDF](https://github.com/Peau-Vae/Peau-Vae.github.io/releases/download/large-files/document.pdf)
