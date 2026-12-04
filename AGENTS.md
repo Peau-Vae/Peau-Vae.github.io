@@ -60,7 +60,7 @@ Activities 现有两个讨论班帖子，PDF 位于 `files/activities/`，后续
 Teaching 页面当前内容：2026 Autumn, TA of MMAT5350 Coding Theory.（用户曾直接在 GitHub 将 Spring 改为 Autumn，以远端为准。）
 - 首页 Explore 链接仍然保留，指向上述页面和 Notes。
 
-顶部导航固定为五项：
+顶部导航固定为五项（2026-12 起全站除首页外无左侧作者侧栏，内容区全宽；首页 `/` 保留侧栏双栏布局，由 `about.md` 的 `author_profile: true` 控制，其余页面/集合默认 `author_profile: false`，见 `_config.yml` defaults；全宽由 `_page.scss`/`_archive.scss` 的 `.sidebar ~` 兄弟选择器与 `main.scss` 中 `max-width: none` 实现）：
 
 | 导航 | 页面文件 | 内容来源 |
 |---|---|---|
