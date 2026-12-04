@@ -182,11 +182,11 @@
 }
 
 .author__name {
-  margin: 0 0 1em;
+  margin: 0 0 1.5em;
 
   @include breakpoint($large) {
     margin-top: 10px;
-    margin-bottom: 10px;
+    margin-bottom: 1.5em;
   }
 }
 .sidebar .author__name {
