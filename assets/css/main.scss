@@ -88,6 +88,12 @@ h1, h2, h3, h4, h5, h6,
 
 .page__content,
 .archive {
+  max-width: none;
+}
+
+/* keep the classic reading width only when the author sidebar is present (homepage) */
+.sidebar ~ .page .page__content,
+.sidebar ~ .archive {
   max-width: 72ch;
 }
 
@@ -136,10 +142,6 @@ a:focus-visible,
 button:focus-visible {
   outline: 3px solid var(--global-link-color);
   outline-offset: 3px;
-}
-
-.author__avatar img {
-  filter: grayscale(1);
 }
 
 .author__urls .author__desktop {
